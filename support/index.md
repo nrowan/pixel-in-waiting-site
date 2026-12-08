@@ -41,10 +41,16 @@ remove them from your list.
 can include **Platforms Owned On**, and restoring that file brings the platforms back.
 
 **Which platform did I play a game on? Can I own it on more than one?**
-Open the game and look at **You own it on** in the Your Game card. Choose **Add a platform**, then set how you
-have it (purchased or subscription), its started and ended days and its hours. Each platform keeps its own days and
-hours, and the game keeps one status. The platform marked **Platform Played** is the one the game's own Started and
-Ended days follow. Friends you share with can see these platforms.
+Open the game and look at **Platforms** in the Your Game card. Choose **Add a platform**, then set how you have it
+(purchased, subscription or borrowed), whether you **still have it**, its started and ended days and its hours. A ✓
+on a platform means you played the game there. Each platform keeps its own days and hours, and the game keeps one
+status. The platform marked **Platform Played** (shown once you have started the game) is the one the game's own
+Started and Ended days follow. Friends you share with can see these platforms.
+
+**I sold a game. How do I say I no longer have it?**
+Open the game, choose its platform in **Platforms** and set **Still have it?** to **No**. The game keeps its status,
+so a game you finished stays Played. If it was Owned and you have it nowhere else, the app asks whether to move it
+back to Wishlist. **My Games ▸ Filters ▸ Do You Have It?** lists the games you have, no longer have, or haven't said.
 
 **A game was added as the wrong edition (for example the PC release of a game I played on PlayStation). How do I fix it?**
 Open the game and click the small **Wikidata** tag above the Your Game card. Search for the right game and pick it.
@@ -61,9 +67,11 @@ that conflicts with one you already have is offered unticked, so yours stays unl
 changes nothing.
 
 **Can the app fill in the platform for me?**
-Yes. In **Settings ▸ General**, choose a **Default platform**. When you mark a game Owned, Playing, Played or Abandoned and its
-platform is empty, the app fills in the default, if the game is on that platform. It never replaces a platform you
-set, and the setting is kept on this device only.
+Yes. In **Settings ▸ General ▸ My systems**, add the systems you play on and tap the ★ next to your main one. When you
+mark a game Owned, Playing, Played or Abandoned and its platform is empty, the app fills in your main system, if the
+game is on it. It never replaces a platform you set. Your systems are saved in your iCloud, so your other devices
+have them, and friends you share with can see them. (If you had a default platform before, it became your first
+system.)
 
 **Can I change the status, interest or platform of many games at once?**
 On iPhone or iPad, tap **More ▸ Select Games** (or press and hold a game and choose **Select**), tick the games, then tap
