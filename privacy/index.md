@@ -5,7 +5,7 @@ title: "Pixel In Waiting — Privacy Policy"
 
 # Pixel In Waiting — Privacy Policy
 
-_Effective 2026-11-27_
+_Effective 2026-12-08_
 
 Pixel In Waiting is an app for Mac, iPhone and iPad that tracks video games you have played or want to play. It is
 made by Nate Rowan, one person. This page says what happens to your data.
@@ -31,7 +31,7 @@ This is the whole list. The developer runs one small server (on Cloudflare) for 
 
 Your library (games, statuses, ratings, notes, dates, platforms and hours), your settings, friends' libraries shared
 with you, an undo history, a log of sharing events, and saved game details and pictures are kept on your device. With
-iCloud sync, your library and a few facts about each game are also kept in **your own iCloud account**, which the
+iCloud sync, your library, the list of systems you play on, and a few facts about each game are also kept in **your own iCloud account**, which the
 developer cannot read. Reminders are made on your device. Files you import are read on your device and are not sent
 anywhere.
 
@@ -55,7 +55,7 @@ Like any website, every service below sees your device's IP address.
 
 Sharing is your choice. A friend you share with can see **your whole library, including your notes and reviews**, and
 can add a game to it. The app does not let them change or delete anything; iCloud itself gives an invited friend write
-access, so that limit is kept by the app. Your friends see the profile name you choose. Removing a friend removes the
+access, so that limit is kept by the app. Your friends see the profile name you choose and the list of systems you play on, with your main one. Removing a friend removes the
 link on both sides and each person's copy of the other's library. Only share with people you are happy to show your
 list to.
 
@@ -94,6 +94,7 @@ you.
 | 2026-11-26 | Described viewing a game's pictures full screen (a larger copy comes from IGDB's image servers and is not saved) and the Watch trailer button, which opens YouTube. Nothing new is collected by the developer, and the App Store privacy label stays "Data Not Collected". |
 | 2026-11-26 | Updated the Settings paths for the new Settings layout (Notifications, Prices, Sync & Storage, Your Games, About & Help). Nothing about what is collected, sent or kept changed. |
 | 2026-11-27 | Rewritten to be shorter and more general. It now starts with the few things that are kept. Also covers choosing a genre when asking for a game to play: the genre's name is sent to the developer's server. Nothing new is kept about you. |
+| 2026-12-08 | Described My systems, the list of systems you play on (with a main one): it is kept in your own iCloud account with your library and profile name, so a friend you share with can see it. Nothing new is sent to the developer or to anyone else, and the App Store privacy label stays as it is. |
 
 ## Contact
 
